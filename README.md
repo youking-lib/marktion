@@ -1,10 +1,12 @@
+
+
 # Marktion
 
 Marktion is a markdown editor, with progressive workshop system
 
 ## Quick Start
 
-1. install dependences
+1. install dependencies
 
 ```shell
 pnpm i
